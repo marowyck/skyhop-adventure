@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FF2A1E4A</color>
+    <color name="night">#FF140C34</color>
+    <color name="panel">#E01E1650</color>
+    <color name="panel_soft">#33FFFFFF</color>
+    <color name="stroke">#55FFFFFF</color>
+    <color name="text">#FFFFFFFF</color>
+    <color name="text_muted">#FFC9C2EE</color>
+    <color name="coral">#FFFF5D73</color>
+    <color name="coral_dark">#FFC4324B</color>
+    <color name="yellow">#FFFFD93D</color>
+    <color name="yellow_dark">#FFD19A00</color>
+    <color name="mint">#FF3DDC97</color>
+    <color name="mint_dark">#FF1E9A66</color>
+    <color name="blue">#FF4CC9F0</color>
+    <color name="blue_dark">#FF2383B8</color>
+    <color name="purple">#FF8E6CFF</color>
+    <color name="purple_dark">#FF5A3FC4</color>
+</resources>
